@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Ferris Wheel | Immersive Experience</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="night-mode">
+    <div class="scene">
+        <!-- Celestial Bodies -->
+        <div class="celestial-container">
+            <div class="sun"></div>
+            <div class="moon"></div>
+        </div>
+
+        <!-- Background Elements -->
+        <div class="stars"></div>
+        <div class="clouds"></div>
+        <div class="skyline"></div>
+        
+        <!-- Ground and Details -->
+        <div class="ground">
+            <div class="ground-details">
+                <div class="booth"></div>
+                <div class="fence"></div>
+            </div>
+        </div>
+
+        <!-- Ferris Wheel -->
+        <div class="wheel-container">
+            <div class="stand"></div>
+            <div class="wheel" id="main-wheel">
+                <div class="wheel-inner"></div>
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+
+                <div class="cabin-anchor"><div class="cabin"><span></span></div></div>
+                <div class="cabin-anchor"><div class="cabin"><span></span></div></div>
+                <div class="cabin-anchor"><div class="cabin"><span></span></div></div>
+                <div class="cabin-anchor"><div class="cabin"><span></span></div></div>
+                <div class="cabin-anchor"><div class="cabin"><span></span></div></div>
+                <div class="cabin-anchor"><div class="cabin"><span></span></div></div>
+                <div class="cabin-anchor"><div class="cabin"><span></span></div></div>
+                <div class="cabin-anchor"><div class="cabin"><span></span></div></div>
+            </div>
+        </div>
+
+        <!-- Enhanced Controls -->
+        <div class="controls-panel">
+            <div class="controls-header">
+                <h2>Elite Controls</h2>
+                <button id="minimize-controls" title="Minimize">×</button>
+            </div>
+            
+            <div class="control-group">
+                <label for="speed">Rotation Speed</label>
+                <input type="range" id="speed" min="2" max="30" value="10" step="1">
+            </div>
+
+            <div class="button-grid">
+                <button id="toggle-play" class="primary">Pause</button>
+                <button id="toggle-direction">Reverse</button>
+                <button id="toggle-theme">Day Mode</button>
+                <button id="toggle-sound">Sound On</button>
+            </div>
+
+            <div class="weather-selector">
+                <button data-weather="clear" class="active">Clear</button>
+                <button data-weather="rain">Rain</button>
+                <button data-weather="snow">Snow</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hidden Audio Elements -->
+    <audio id="ambient-sound" loop src="https://assets.mixkit.co/music/preview/mixkit-carnival-ride-hum-loop-2555.mp3"></audio>
+
+    <script src="./script.js"></script>
+</body>
+</html>
+
